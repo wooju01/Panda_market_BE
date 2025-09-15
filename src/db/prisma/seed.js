@@ -5,8 +5,8 @@ const prisma = new PrismaClient();
 async function main() {
   await prisma.user.create({
     data: {
-      email: "testuser@example.com",
-      nickname: "testuser",
+      email: "testuser1@example.com",
+      nickname: "testuser1",
       image: null,
       encryptedPassword: "asd1234",
     },
